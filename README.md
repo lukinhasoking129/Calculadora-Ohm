@@ -1,44 +1,36 @@
-# ⚡ Calculadora da Lei de Ohm (Kotlin)
+# Calculadora-Ohm (Ohm's Law Calculator)
 
-Aplicação desenvolvida em Kotlin para calcular valores elétricos com base na Lei de Ohm, permitindo determinar tensão, corrente e resistência de forma simples e rápida.
+A Kotlin console program that calculates voltage, current or resistance using Ohm's Law.
 
-# 📌 Sobre o Projeto
+## About
 
-Este projeto foi desenvolvido com o objetivo de aplicar conceitos de programação utilizando Kotlin, aliado a fundamentos básicos da eletricidade. <br>
-<br>
-A calculadora utiliza a fórmula da Lei de Ohm para resolver problemas envolvendo: <br>
+This is an educational project that practices Kotlin programming together with basic electricity concepts. The program asks for two of the three values (voltage, current or resistance) and computes the third one. It keeps a list of the calculations made while the program is running, so the user can review them.
 
-Tensão (V) <br>
-Corrente (I) <br>
-Resistência (R)
+Formulas used:
 
-# ⚡ Lei de Ohm
+- V = R × I
+- I = V / R
+- R = V / I
 
-A relação entre as grandezas elétricas é dada por: <br>
+## Features
 
-V = R × I <br>
-I = V / R <br>
-R = V / I
+- Calculate voltage (V) from current and resistance
+- Calculate current (I) from voltage and resistance
+- Calculate resistance (R) from voltage and current
+- View the history of calculations made in the current run
+- Text menu in the console
 
-# 🚀 Funcionalidades
+## Tech Stack
 
-✔ Cálculo de tensão (V) <br>
-✔ Cálculo de corrente (I) <br>
-✔ Cálculo de resistência (R) <br>
-✔ Interface simples e direta (dependendo da implementação)
+- Kotlin (version not stated in the repository)
+- Console input and output (`readLine`)
 
-# 🛠️ Tecnologias Utilizadas
-Kotlin
+## Getting Started
 
-# 📈 Visão de Melhoria
- Interface gráfica (GUI) <br>
- Validação de entradas <br>
- Melhor experiência do usuário
- 
-# 📌 Observações
-Projeto com fins educacionais
+The program is in `jdoodle.kt`. It has a `main()` function and runs in the console. Open the file in an IDE with Kotlin support (such as IntelliJ IDEA) and run it, or compile it with the Kotlin compiler.
 
-# 👨‍💻 Autor
+The repository also includes a Portuguese user manual: `Manual de Uso - Calculadora da Lei de Ohm.docx`.
 
-Lucas Ramos <br>
-🎓 Estudante de Ciência da Computação
+## Project Status
+
+Educational project. The README lists planned improvements: a graphical interface (GUI), input validation and a better user experience.
